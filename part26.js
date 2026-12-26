@@ -1,0 +1,1 @@
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",function(){try{mgInit();}catch(e){}});}else{try{mgInit();}catch(e){}}
